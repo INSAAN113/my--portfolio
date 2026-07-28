@@ -3,96 +3,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Portfolio</title>
+
+    <title>Student Portfolio | Naman Garg</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- Main Title -->
-    <h1>Student Portfolio</h1>
-    
-    <!-- Navigation Links -->
-    <a href="#about">About</a> | 
-    <a href="#skills">Skills</a> | 
-    <a href="#hobbies">Hobbies</a> | 
-    <a href="#academics">Academics</a> | 
-    
-    
-    <hr>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="logo">Naman<span>.</span></div>
 
-    <!-- About Me Section -->
-    <h3 id="about">About Me</h3>
-    
-    <!-- Floral Image Placeholder -->
-    <img src="dahlia-1508785047.avif" alt="Floral Header Graphic" width="150"><br><br>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#hobbies">Hobbies</a>
+            <a href="#academics">Academics</a>
+        </nav>
+    </header>
 
-    <p><b>Name:</b> Naman Garg</p>
-    <p><b>Roll Number:</b> 2400270130113</p>
-    <p><b>Branch:</b> Information Technology</p>
-    <p><b>College:</b> Ajay Kumar Garg Engineering College</p>
-    <p>I am pursuing <b>B.Tech Third Year</b>. I am learning <mark>Full Stack Web Development</mark>. My goal is to become a Soft</p>
 
-    <hr>
+    <!-- Hero Section -->
+    <section class="hero">
 
-    <!-- Skills Section -->
-    <h3 id="skills">Skills</h3>
-    <ul>
-        <li>C Programming</li>
-        <li>Python</li>
-        <li>Java</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Git & GitHub</li>
-    </ul>
+        <div class="hero-content">
+            <p class="intro">Hello, I am</p>
 
-    <hr>
+            <h1>Naman Garg</h1>
 
-    <!-- Hobbies Section -->
-    <h3 id="hobbies">Hobbies</h3>
-    <ol>
-        <li>Reading Books</li>
-        <li>Listening to Music</li>
-        <li>Playing Cricket</li>
-        <li>Coding</li>
-    </ol>
+            <h2>B.Tech Student | Information Technology</h2>
 
-    <hr>
+            <p>
+                I am a B.Tech Third Year student passionate about
+                <strong>Full Stack Web Development</strong>.
+                I love learning new technologies and building creative web applications.
+            </p>
 
-    <!-- Academic Details Section -->
-    <h3 id="academics">Academic Details</h3>
-    <table border="1">
-        <thead>
-            <tr>
-                <th>Semester</th>
-                <th>CGPA</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>1</td>
-                <td>6.89</td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>7</td>
-            </tr>
-        </tbody>
-    </table>
+            <a href="#about" class="btn">Explore My Portfolio</a>
+        </div>
 
-    <hr>
+        <div class="hero-image">
+            <img src="dahlia-1508785047.avif" alt="Floral Header Graphic">
+        </div>
 
-    <!-- Favourite Subjects Section -->
-    <h3>Favourite Subjects</h3>
-    <ul>
-        <li>Data Structures</li>
-        <li>Operating System</li>
-        <li>Database Management System</li>
-       
-        <li>Web Development</li>
-    </ul>
+    </section>
 
-    <hr>
 
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- About Section -->
+        <section id="about" class="section">
+
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-card">
+
+                <div class="about-info">
+                    <p><strong>Name:</strong> Naman Garg</p>
+                    <p><strong>Roll Number:</strong> 2400270130113</p>
+                    <p><strong>Branch:</strong> Information Technology</p>
+                    <p><strong>College:</strong> Ajay Kumar Garg Engineering College</p>
+                    <p><strong>Year:</strong> B.Tech Third Year</p>
+                    <p>
+                        I am currently learning
+                        <span class="highlight">Full Stack Web Development</span>.
+                        My goal is to become a skilled Software Developer and build
+                        innovative applications.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <div class="skill-icon">C</div>
+                    <h3>C Programming</h3>
+                    <p>Programming fundamentals and problem solving.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">Py</div>
+                    <h3>Python</h3>
+                    <p>Basic programming and application development.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">J</div>
+                    <h3>Java</h3>
+                    <p>Object-oriented programming concepts.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">H</div>
+                    <h3>HTML</h3>
+                    <p>Creating structured and semantic web pages.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">C</div>
+                    <h3>CSS</h3>
+                    <p>Designing attractive and responsive websites.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Adding interactivity and dynamic features.</p>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">Git</div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control and project collaboration.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Hobbies Section -->
+        <section id="hobbies" class="section">
+
+            <h2 class="section-title">My Hobbies</h2>
+
+            <div class="hobbies-grid">
+
+                <div class="hobby-card">
+                    <span>📚</span>
+                    <h3>Reading Books</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <span>🎵</span>
+                    <h3>Listening to Music</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <span>🏏</span>
+                    <h3>Playing Cricket</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <span>💻</span>
+                    <h3>Coding</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Academic Section -->
+        <section id="academics" class="section">
+
+            <h2 class="section-title">Academic Details</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Semester</th>
+                            <th>CGPA</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Semester 1</td>
+                            <td>6.89</td>
+                        </tr>
+
+                        <tr>
+                            <td>Semester 2</td>
+                            <td>7.00</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Favourite Subjects -->
+        <section class="section">
+
+            <h2 class="section-title">Favourite Subjects</h2>
+
+            <div class="subjects">
+
+                <span>Data Structures</span>
+                <span>Operating System</span>
+                <span>Database Management System</span>
+                <span>Web Development</span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Naman Garg | Student Portfolio
+        </p>
+
+    </footer>
 
 </body>
 </html>
